@@ -6,7 +6,7 @@ Dortmund, Germany · M.Sc. Data Science, TU Dortmund University
 
 I build and evaluate practical AI applications—from sensor and image-based machine learning to document analysis, retrieval systems, and agent workflows. My work combines a software engineering background with research on model evaluation, class imbalance, calibration, and model limitations.
 
-[Portfolio](https://visheshsrivastava.com/) · [LinkedIn](https://www.linkedin.com/in/iamvisheshsrivastava/) · [Research / ORCID](https://orcid.org/0009-0003-4572-5689)
+[Portfolio](https://visheshsrivastava.com/) · [LinkedIn](https://www.linkedin.com/in/iamvisheshsrivastava/) · [Research / ORCID](https://orcid.org/0009-0003-4572-5689) · [Google Scholar](https://scholar.google.com/citations?user=dncL-HQAAAAJ)
 
 ## Selected projects
 
@@ -27,7 +27,7 @@ A selection of independent projects and research code. Prototype scope, evaluati
 
 ## Research & publications
 
-Second author of two peer-reviewed papers:
+Second author of two peer-reviewed papers. Full citation record on [Google Scholar](https://scholar.google.com/citations?user=dncL-HQAAAAJ):
 
 - **Autoencoder Optimization for Anomaly Detection: A Comparative Study with Shallow Algorithms**  
   Vikas Kumar, **Vishesh Srivastava**, Sadia Mahjabin, Arindam Pal, Simon Klüttermann, Emmanuel Müller. IEEE IJCNN, 2024.  
@@ -66,4 +66,4 @@ Practical AI applications, reliable ML evaluation, agent workflows, and how mode
 
 **Languages:** English — fluent · German — approximately A2.
 
-[Portfolio](https://visheshsrivastava.com/) · [LinkedIn](https://www.linkedin.com/in/iamvisheshsrivastava/) · [Contact](https://visheshsrivastava.com/contact/)
+[Portfolio](https://visheshsrivastava.com/) · [LinkedIn](https://www.linkedin.com/in/iamvisheshsrivastava/) · [Google Scholar](https://scholar.google.com/citations?user=dncL-HQAAAAJ) · [Contact](https://visheshsrivastava.com/contact/)
